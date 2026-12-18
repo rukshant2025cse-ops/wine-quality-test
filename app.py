@@ -4,8 +4,7 @@ import pandas as pd
 import joblib
 
 # Load trained model
-model = joblib.load("models/
-wine_quality_model.pkl")
+model = joblib.load("wine_quality_model.pkl")
 
 st.title("🍷 Wine Quality Prediction")
 st.write("Predict wine quality using Machine Learning")
